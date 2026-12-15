@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проходимость и конструкция — LADA Niva</title>
+  <meta name="description" content="Инженерные преимущества LADA Niva: интерактивная схема постоянного полного привода 4x4, геометрическая проходимость, ремонтопригодность и оснащение версий Urban / [BLACK].">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="LADA Niva — на главную">
+        <span class="brand__mark" aria-hidden="true">4×4</span>
+        <span>LADA NIVA</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        Меню
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Основная навигация" data-site-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="capability.html" aria-current="page">Проходимость</a></li>
+          <li><a class="site-nav__link" href="models.html">Модели</a></li>
+          <li><a class="site-nav__link" href="ownership.html">Выгода</a></li>
+          <li><a class="site-nav__link" href="stories.html">В деле</a></li>
+          <li class="site-nav__item--mobile-only"><a class="site-nav__link" href="testdrive.html">Тест-драйв</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header-cta" href="testdrive.html">Тест-драйв</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero__eyebrow">Инженерия 4×4</p>
+        <h1 class="page-hero__title">Простая механика надёжнее сложной электроники там, где нет связи</h1>
+        <p class="page-hero__lead">
+          В 1977 году ВАЗ-2121 объединил несущий кузов, независимую переднюю подвеску и постоянный полный привод с понижающей передачей и блокировкой дифференциала — эта схема до сих пор определяет характер модели.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive 4x4 Diagram -->
+    <section class="section section--dark" aria-labelledby="drivetrain-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">01 — Схема трансмиссии</p>
+          <h2 class="section__title" id="drivetrain-title">Как работает постоянный полный привод 4×4</h2>
+          <p class="section__lead">
+            Переключайте режимы раздаточной коробки, чтобы увидеть задействованные узлы на схеме.
+          </p>
+        </header>
+
+        <div class="btn-row" style="margin-bottom:24px;" role="group" aria-label="Режимы трансмиссии">
+          <button class="tab-btn" type="button" aria-pressed="true" data-drive-mode="fulltime">Постоянный 4×4</button>
+          <button class="tab-btn" type="button" aria-pressed="false" data-drive-mode="lock">Блокировка межосевого дифференциала</button>
+          <button class="tab-btn" type="button" aria-pressed="false" data-drive-mode="lowrange">Понижающая передача (+ Bronto)</button>
+        </div>
+
+        <div class="grid-12" style="align-items:center;">
+          <div class="diagram-box" style="grid-column:1 / span 7;">
+            <svg class="drivetrain-svg" viewBox="0 0 720 300" role="img" aria-labelledby="svg-dt-title svg-dt-desc">
+              <title id="svg-dt-title">Принципиальная схема трансмиссии LADA Niva 4×4</title>
+              <desc id="svg-dt-desc">Двигатель, 5-ступенчатая КПП, раздаточная коробка с блокировкой межосевого дифференциала и карданные валы к переднему и заднему редукторам.</desc>
+
+              <!-- Axles -->
+              <line x1="120" y1="55" x2="120" y2="245" stroke="#454E48" stroke-width="6" stroke-linecap="round" />
+              <line x1="600" y1="55" x2="600" y2="245" stroke="#454E48" stroke-width="6" stroke-linecap="round" />
+
+              <!-- Wheels -->
+              <rect x="96" y="34" width="48" height="24" rx="4" fill="#2F3B34" stroke="#C2C9C4" stroke-width="1.5" />
+              <rect x="96" y="242" width="48" height="24" rx="4" fill="#2F3B34" stroke="#C2C9C4" stroke-width="1.5" />
+              <rect x="576" y="34" width="48" height="24" rx="4" fill="#2F3B34" stroke="#C2C9C4" stroke-width="1.5" />
+              <rect x="576" y="242" width="48" height="24" rx="4" fill="#2F3B34" stroke="#C2C9C4" stroke-width="1.5" />
+
+              <!-- Driveshafts -->
+              <line id="line-front" class="svg-line is-highlighted" x1="120" y1="150" x2="365" y2="150" stroke="#7A867E" stroke-width="4" />
+              <line id="line-rear" class="svg-line is-highlighted" x1="395" y1="150" x2="600" y2="150" stroke="#7A867E" stroke-width="4" />
+
+              <!-- Engine -->
+              <rect id="node-engine" class="svg-node is-highlighted" x="150" y="122" width="90" height="56" rx="4" fill="#141916" stroke="#C2C9C4" stroke-width="1.5" />
+              <text x="195" y="147" text-anchor="middle" fill="#F4F2EC" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600">Двигатель</text>
+              <text x="195" y="164" text-anchor="middle" fill="#C2C9C4" font-family="JetBrains Mono, monospace" font-size="10">1.7 / 1.8 л</text>
+
+              <!-- Gearbox -->
+              <rect id="node-gearbox" class="svg-node is-highlighted" x="255" y="124" width="76" height="52" rx="4" fill="#141916" stroke="#C2C9C4" stroke-width="1.5" />
+              <text x="293" y="147" text-anchor="middle" fill="#F4F2EC" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600">КПП</text>
+              <text x="293" y="164" text-anchor="middle" fill="#C2C9C4" font-family="JetBrains Mono, monospace" font-size="10">5МТ</text>
+
+              <!-- Transfer case -->
+              <rect id="node-transfer" class="svg-node is-highlighted" x="348" y="114" width="112" height="72" rx="4" fill="#264234" stroke="#F4F2EC" stroke-width="1.5" />
+              <text x="404" y="141" text-anchor="middle" fill="#F4F2EC" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600">Раздатка</text>
+              <text x="404" y="159" text-anchor="middle" fill="#C2C9C4" font-family="JetBrains Mono, monospace" font-size="10">4×4 + Пониж.</text>
+
+              <!-- Center Lock badge -->
+              <rect id="node-lock" class="svg-node" x="358" y="206" width="92" height="36" rx="4" fill="#141916" stroke="#C2C9C4" stroke-width="1.5" />
+              <text x="404" y="228" text-anchor="middle" fill="#F4F2EC" font-family="JetBrains Mono, monospace" font-size="10">Блокировка</text>
+
+              <!-- Front & Rear diffs -->
+              <circle id="node-front-diff" class="svg-node is-highlighted" cx="120" cy="150" r="18" fill="#141916" stroke="#F4F2EC" stroke-width="1.5" />
+              <text x="120" y="154" text-anchor="middle" fill="#F4F2EC" font-family="JetBrains Mono, monospace" font-size="9">ПМ</text>
+
+              <circle id="node-rear-diff" class="svg-node is-highlighted" cx="600" cy="150" r="18" fill="#141916" stroke="#F4F2EC" stroke-width="1.5" />
+              <text x="600" y="154" text-anchor="middle" fill="#F4F2EC" font-family="JetBrains Mono, monospace" font-size="9">ЗМ</text>
+            </svg>
+          </div>
+
+          <div class="card card--dark" style="grid-column:8 / -1;" aria-live="polite">
+            <span class="card__num">АКТИВНЫЙ РЕЖИМ</span>
+            <h3 class="card__title" id="drive-mode-title">Постоянный полный привод (4×4)</h3>
+            <p class="card__text" id="drive-mode-text">
+              Крутящий момент от двигателя через 5-ступенчатую КПП и раздаточную коробку постоянно передаётся на все четыре колеса. Межосевой дифференциал позволяет осям вращаться с разной скоростью в поворотах на асфальте — без жёсткой нагрузки на трансмиссию.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Geometry & Weight -->
+    <section class="section" aria-labelledby="geometry-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">02 — Геометрия и вес</p>
+          <h2 class="section__title" id="geometry-title">Почему короткая база и малая масса решают на рельефе</h2>
+          <p class="section__lead">
+            Проходимость определяется не только мощностью мотора, но и тем, как кузов соотносится с канавами, склонами и колейностью.
+          </p>
+        </header>
+
+        <div class="grid-12" style="align-items:center;">
+          <div class="diagram-box" style="grid-column:1 / span 6;">
+            <svg viewBox="0 0 600 280" role="img" aria-labelledby="svg-geo-title svg-geo-desc">
+              <title id="svg-geo-title">Геометрическая проходимость LADA Niva Legend</title>
+              <desc id="svg-geo-desc">Схема углов въезда 40–42 градуса, съезда 37–40 градусов, клиренса 200 мм и колёсной базы 2200 мм.</desc>
+              <!-- Ground line -->
+              <line x1="20" y1="230" x2="580" y2="230" stroke="#7A867E" stroke-width="2" stroke-dasharray="6 4" />
+              <!-- Approach and departure angle guides -->
+              <line x1="150" y1="230" x2="50" y2="145" stroke="#E07A48" stroke-width="2" />
+              <line x1="450" y1="230" x2="555" y2="155" stroke="#E07A48" stroke-width="2" />
+              <!-- Simplified Niva silhouette -->
+              <path d="M105 162 L112 122 L205 118 L242 74 L445 74 L462 122 L488 126 L492 168 L105 168 Z" fill="#264234" stroke="#F4F2EC" stroke-width="2" />
+              <!-- Wheels -->
+              <circle cx="170" cy="195" r="35" fill="#141916" stroke="#F4F2EC" stroke-width="3" />
+              <circle cx="170" cy="195" r="14" fill="#2F3B34" />
+              <circle cx="430" cy="195" r="35" fill="#141916" stroke="#F4F2EC" stroke-width="3" />
+              <circle cx="430" cy="195" r="14" fill="#2F3B34" />
+              <!-- Callouts -->
+              <text x="48" y="132" fill="#E07A48" font-family="JetBrains Mono, monospace" font-size="13">40–42° въезд</text>
+              <text x="458" y="138" fill="#E07A48" font-family="JetBrains Mono, monospace" font-size="13">37–40° съезд</text>
+              <line x1="300" y1="168" x2="300" y2="230" stroke="#F4F2EC" stroke-width="1.5" />
+              <text x="300" y="256" text-anchor="middle" fill="#F4F2EC" font-family="JetBrains Mono, monospace" font-size="13">Клиренс 200 мм (Legend) · База 2200 мм</text>
+            </svg>
+          </div>
+
+          <div class="grid-2" style="grid-column:7 / -1;">
+            <article class="card">
+              <span class="card__num">ПРОСВЕТ</span>
+              <h3 class="card__title">200 / 220 / 240 мм</h3>
+              <p class="card__text">Legend предлагает 200 мм, Travel — 220 мм, а специальная Bronto — 240 мм за счёт усиленной подвески и шин 235/75 R15.</p>
+            </article>
+            <article class="card">
+              <span class="card__num">БРОД</span>
+              <h3 class="card__title">0,3–0,5 м штатно</h3>
+              <p class="card__text">Заводские инструкции допускают преодоление брода глубиной 0,3–0,5 м на стандартной машине; при профильной подготовке порог выше.</p>
+            </article>
+            <article class="card">
+              <span class="card__num">БАЗА</span>
+              <h3 class="card__title">2200 мм (Legend)</h3>
+              <p class="card__text">Короткая колёсная база снижает риск повиснуть на «гребне» между ямами и улучшает маневренность в лесу.</p>
+            </article>
+            <article class="card">
+              <span class="card__num">ВЕС</span>
+              <h3 class="card__title">1285 кг снаряжённая</h3>
+              <p class="card__text">Лёгкий несущий кузов даёт меньшее удельное давление на снег, мокрый дёрн и торф по сравнению с тяжёлыми рамниками.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comfort & Evolution -->
+    <section class="section section--muted" aria-labelledby="comfort-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">03 — Эволюция и удобство</p>
+          <h2 class="section__title" id="comfort-title">Что есть в современных версиях Urban и [BLACK]</h2>
+          <p class="section__lead">
+            Современная Niva Legend сохраняет механическую основу, но предлагает повседневный комфорт для города и трассы.
+          </p>
+        </header>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card__num">КЛИМАТ И ОБЗОР</span>
+            <h3 class="card__title">Кондиционер и обогревы</h3>
+            <p class="card__text">В исполнении Urban устанавливаются кондиционер, подогрев передних сидений, электропривод и обогрев наружных зеркал, электростеклоподъёмники.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">ДИЗАЙН URBAN</span>
+            <h3 class="card__title">Интегрированные бамперы</h3>
+            <p class="card__text">Пластиковые бамперы в цвет кузова и легкосплавные диски адаптируют внешний вид классической Нивы к городскому потоку.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">СПЕЦСЕРИЯ [BLACK]</span>
+            <h3 class="card__title">Чёрные акценты в салоне</h3>
+            <p class="card__text">16-дюймовые чёрные легкосплавные диски, чёрная обивка потолка, износостойкая отделка сидений и фирменные накладки на пороги.</p>
+          </article>
+        </div>
+
+        <div class="btn-row" style="margin-top:28px;">
+          <a class="btn btn--primary" href="models.html">Сравнить Legend, Bronto и Travel</a>
+          <a class="btn btn--secondary" href="ownership.html">Посмотреть экономику владения</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h2 class="footer__title">LADA Niva — Презентация возможностей</h2>
+          <p class="footer__text">Информационный проект о конструктивных преимуществах, версиях и истории LADA Niva.</p>
+          <p class="footer__text" style="margin-bottom:0;">Актуальные комплектации и прайс-листы: <a class="footer__link" href="https://www.lada.ru/" target="_blank" rel="noopener noreferrer">lada.ru</a>.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Разделы сайта</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Главная</a></li>
+            <li><a class="footer__link" href="capability.html">Проходимость и конструкция</a></li>
+            <li><a class="footer__link" href="models.html">Модели и версии</a></li>
+            <li><a class="footer__link" href="ownership.html">Выгода и владение</a></li>
+            <li><a class="footer__link" href="stories.html">В деле: сценарии и история</a></li>
+            <li><a class="footer__link" href="testdrive.html">Тест-драйв и чек-лист</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Ключевые цифры</h2>
+          <ul class="footer__list mono" style="font-size:0.86rem;">
+            <li>В серии: с 5 апреля 1977</li>
+            <li>Привод: постоянный 4×4</li>
+            <li>Клиренс: 200 / 220 / 240 мм</li>
+            <li>Масса Legend: 1285 кг</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>Демонстрационный веб-проект · Только проверенные технические факты</span>
+        <span class="mono">WCAG 2.1 AA+ · Editorial Utility Grid</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

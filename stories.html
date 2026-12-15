@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>В деле: сценарии и история — LADA Niva</title>
+  <meta name="description" content="Реальные сценарии применения LADA Niva, популярные направления доработки и документальная хроника достижений с 1977 года: Дакар, Антарктида, Эверест.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="LADA Niva — на главную">
+        <span class="brand__mark" aria-hidden="true">4×4</span>
+        <span>LADA NIVA</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        Меню
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Основная навигация" data-site-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="capability.html">Проходимость</a></li>
+          <li><a class="site-nav__link" href="models.html">Модели</a></li>
+          <li><a class="site-nav__link" href="ownership.html">Выгода</a></li>
+          <li><a class="site-nav__link" href="stories.html" aria-current="page">В деле</a></li>
+          <li class="site-nav__item--mobile-only"><a class="site-nav__link" href="testdrive.html">Тест-драйв</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header-cta" href="testdrive.html">Тест-драйв</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero__eyebrow">Практика и наследие</p>
+        <h1 class="page-hero__title">Автомобиль, который проверяли Антарктидой, Гималаями и лесной колеёй</h1>
+        <p class="page-hero__lead">
+          Отфильтруйте сценарии эксплуатации, изучите направления доработок и посмотрите ключевые исторические вехи модели с 1977 года.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filterable Scenarios -->
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">01 — Реальные сценарии</p>
+          <h2 class="section__title" id="gallery-title">Среда обитания LADA Niva</h2>
+          <p class="section__lead" id="story-count" aria-live="polite">
+            Показано сценариев: 4
+          </p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Фильтр сценариев">
+          <button class="filter-btn" type="button" aria-pressed="true" data-story-filter="all">Все</button>
+          <button class="filter-btn" type="button" aria-pressed="false" data-story-filter="offroad">Бездорожье</button>
+          <button class="filter-btn" type="button" aria-pressed="false" data-story-filter="winter">Зима</button>
+          <button class="filter-btn" type="button" aria-pressed="false" data-story-filter="expedition">Путешествия</button>
+          <button class="filter-btn" type="button" aria-pressed="false" data-story-filter="daily">Город и дача</button>
+        </div>
+
+        <div class="grid-2">
+          <article class="card story-card" data-story-category="offroad">
+            <div class="card__media">
+              <img src="assets/images/niva-mud.jpg" alt="Белая LADA Niva Legend преодолевает размытую лесную колею" width="1280" height="720">
+            </div>
+            <span class="card__num">БЕЗДОРОЖЬЕ</span>
+            <h3 class="card__title">Лесная колея и весенняя распутица</h3>
+            <p class="card__text">Короткая база 2200 мм и углы въезда 40–42° позволяют переезжать промоины и не цеплять грунт там, где длиннобазные кроссоверы садятся на пороги.</p>
+          </article>
+
+          <article class="card story-card" data-story-category="winter">
+            <div class="card__media">
+              <img src="assets/images/hero-niva.jpg" alt="LADA Niva Legend на заснеженной таёжной дороге" width="1280" height="720">
+            </div>
+            <span class="card__num">ЗИМА</span>
+            <h3 class="card__title">Таёжные дороги и нечищеные дворы</h3>
+            <p class="card__text">Постоянный полный привод с межосевой блокировкой даёт уверенный старт на укатанном снегу и подъёмах без ожидания подключения задней оси.</p>
+          </article>
+
+          <article class="card story-card" data-story-category="expedition">
+            <div class="card__media">
+              <img src="assets/images/niva-expedition.jpg" alt="Красная классическая Нива с экспедиционным багажником на горном перевале" width="1280" height="720">
+            </div>
+            <span class="card__num">ПУТЕШЕСТВИЯ</span>
+            <h3 class="card__title">Горные перевалы и экспедиции</h3>
+            <p class="card__text">Возможность установки экспедиционного багажника на крышу и тяга на понижающем ряду делают машину практичной для выездов в горы и дальние маршруты.</p>
+          </article>
+
+          <article class="card story-card" data-story-category="daily">
+            <div class="card__media">
+              <img src="assets/images/niva-travel.jpg" alt="Пятидверная LADA Niva Travel на грунтовой дороге у северного озера" width="1280" height="720">
+            </div>
+            <span class="card__num">ГОРОД И ДАЧА</span>
+            <h3 class="card__title">Семья и выезды выходного дня</h3>
+            <p class="card__text">Пятидверная LADA Niva Travel сочетает багажник до 650 л, клиренс 220 мм и удобный второй ряд сидений с полноценной раздаточной коробкой.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tuning Directions -->
+    <section class="section section--muted" aria-labelledby="tuning-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">02 — Потенциал доработки</p>
+          <h2 class="section__title" id="tuning-title">Популярные направления практического тюнинга</h2>
+          <p class="section__lead">
+            Нива легко адаптируется под конкретные задачи владельца — от заводской версии Bronto до экспедиционного оснащения.
+          </p>
+        </header>
+
+        <div class="grid-4">
+          <article class="card">
+            <span class="card__num">ЭКСПЕДИЦИЯ</span>
+            <h3 class="card__title">Багажник и свет</h3>
+            <p class="card__text">Металлические корзины на крышу освобождают салон под спальное место или снаряжение в дальних поездках.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">ТЯЖЁЛЫЙ ОФФ-РОУД</span>
+            <h3 class="card__title">Резина и самоблоки</h3>
+            <p class="card__text">Заводской ориентир — исполнение Bronto с шинами 235/75 R15, усиленным задним мостом и винтовыми самоблоками.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">ЗАЩИТА</span>
+            <h3 class="card__title">Защита картера и КПП</h3>
+            <p class="card__text">Дополнительная стальная защита снизу прикрывает картер и агрегаты на каменистых участках и в колее.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">ГОРОДСКОЙ КОМФОРТ</span>
+            <h3 class="card__title">Версии Urban и [BLACK]</h3>
+            <p class="card__text">Заводские комплектации с кондиционером, обогревами, электроприводами и легкосплавными дисками без потери 4×4.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Historical Timeline -->
+    <section class="section" aria-labelledby="timeline-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">03 — Документальная хроника</p>
+          <h2 class="section__title" id="timeline-title">Ключевые вехи истории с 1977 года</h2>
+          <p class="section__lead">
+            Проверенные факты о серийном производстве, спорте и полярно-высокогорных экспедициях.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline__item">
+            <p class="timeline__year">1977</p>
+            <h3 class="card__title">5 апреля — старт серии</h3>
+            <p class="card__text">На ВАЗ в Тольятти началось серийное производство ВАЗ-2121 «Нива» — первого в мире массового внедорожника с несущим кузовом и постоянным 4×4.</p>
+          </article>
+          <article class="timeline__item">
+            <p class="timeline__year">1982</p>
+            <h3 class="card__title">«Париж — Дакар»</h3>
+            <p class="card__text">Модификация на базе «Нивы» заняла 2-е место в абсолютном зачёте легендарного ралли-марафона.</p>
+          </article>
+          <article class="timeline__item">
+            <p class="timeline__year">1990–2005</p>
+            <h3 class="card__title">Антарктида</h3>
+            <p class="card__text">Стандартный ВАЗ-2121 проработал 15 лет на станции «Беллинсгаузен», пройдя более 40 000 км, и вернулся в музей АВТОВАЗа.</p>
+          </article>
+          <article class="timeline__item">
+            <p class="timeline__year">1998</p>
+            <h3 class="card__title">Эверест, 5300 м</h3>
+            <p class="card__text">Автомобиль своим ходом поднялся до базового лагеря Эвереста на высоту 5300 метров над уровнем моря.</p>
+          </article>
+          <article class="timeline__item">
+            <p class="timeline__year">1999</p>
+            <h3 class="card__title">Тибетское плато</h3>
+            <p class="card__text">Высокогорный подъём в Гималаях на отметку свыше 5700 метров (5726 м) подтвердил работу агрегатов в разреженном воздухе.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h2 class="footer__title">LADA Niva — Презентация возможностей</h2>
+          <p class="footer__text">Информационный проект о конструктивных преимуществах, версиях и истории LADA Niva.</p>
+          <p class="footer__text" style="margin-bottom:0;">Актуальные комплектации и прайс-листы: <a class="footer__link" href="https://www.lada.ru/" target="_blank" rel="noopener noreferrer">lada.ru</a>.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Разделы сайта</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Главная</a></li>
+            <li><a class="footer__link" href="capability.html">Проходимость и конструкция</a></li>
+            <li><a class="footer__link" href="models.html">Модели и версии</a></li>
+            <li><a class="footer__link" href="ownership.html">Выгода и владение</a></li>
+            <li><a class="footer__link" href="stories.html">В деле: сценарии и история</a></li>
+            <li><a class="footer__link" href="testdrive.html">Тест-драйв и чек-лист</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Ключевые цифры</h2>
+          <ul class="footer__list mono" style="font-size:0.86rem;">
+            <li>В серии: с 5 апреля 1977</li>
+            <li>Привод: постоянный 4×4</li>
+            <li>Клиренс: 200 / 220 / 240 мм</li>
+            <li>Масса Legend: 1285 кг</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>Демонстрационный веб-проект · Только проверенные технические факты</span>
+        <span class="mono">WCAG 2.1 AA+ · Editorial Utility Grid</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

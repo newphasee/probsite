@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Модели и версии — LADA Niva Legend, Bronto, Travel</title>
+  <meta name="description" content="Сравнение официальной линейки внедорожников LADA Niva: Legend, Bronto и Travel. Мини-квиз подбора версии под задачи и таблица точных технических характеристик.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="LADA Niva — на главную">
+        <span class="brand__mark" aria-hidden="true">4×4</span>
+        <span>LADA NIVA</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        Меню
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Основная навигация" data-site-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="capability.html">Проходимость</a></li>
+          <li><a class="site-nav__link" href="models.html" aria-current="page">Модели</a></li>
+          <li><a class="site-nav__link" href="ownership.html">Выгода</a></li>
+          <li><a class="site-nav__link" href="stories.html">В деле</a></li>
+          <li class="site-nav__item--mobile-only"><a class="site-nav__link" href="testdrive.html">Тест-драйв</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header-cta" href="testdrive.html">Тест-драйв</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero__eyebrow">Модельный ряд</p>
+        <h1 class="page-hero__title">Три варианта исполнения под разный баланс города и бездорожья</h1>
+        <p class="page-hero__lead">
+          В официальной линейке представлены классическая трёхдверная LADA Niva Legend, её экстремальная версия LADA Niva Bronto (ВИС-Авто) и пятидверная LADA Niva Travel.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3-Question Quiz -->
+    <section class="section section--muted" aria-labelledby="quiz-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">01 — Быстрый подбор</p>
+          <h2 class="section__title" id="quiz-title">Какая Нива подойдёт именно вам?</h2>
+          <p class="section__lead">
+            Ответьте на три вопроса о маршрутах и формате кузова — получите обоснованную рекомендацию.
+          </p>
+        </header>
+
+        <form class="panel" id="niva-quiz">
+          <fieldset class="quiz-step">
+            <legend class="quiz-step__legend">1. Где вы планируете ездить чаще всего?</legend>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="terrain" value="mixed" checked>
+                <span>Город + дача и грунтовки</span>
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="terrain" value="extreme">
+                <span>Глубокая колея, лес, горы</span>
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="terrain" value="highway">
+                <span>Трасса, семья, путешествия</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="quiz-step">
+            <legend class="quiz-step__legend">2. Что важнее по кузову и багажнику?</legend>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="body" value="compact" checked>
+                <span>Компактность 3 двери (3640–3740 мм)</span>
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="body" value="five_doors">
+                <span>5 дверей и багажник до 650 л</span>
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="body" value="any">
+                <span>Главное — геометрическая проходимость</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="quiz-step">
+            <legend class="quiz-step__legend">3. Нужны ли с завода самоблоки на обеих осях и клиренс 240 мм?</legend>
+            <div class="quiz-options">
+              <label class="quiz-option">
+                <input type="radio" name="locks" value="no" checked>
+                <span>Достаточно штатного 4×4 и блокировки центра</span>
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="locks" value="yes">
+                <span>Да, нужен заводской офф-роуд пакет</span>
+              </label>
+              <label class="quiz-option">
+                <input type="radio" name="locks" value="comfort">
+                <span>Важнее комфорт и тишина на трассе</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <button class="btn btn--primary" type="submit">Подобрать версию</button>
+
+          <div class="quiz-result" id="quiz-result" hidden aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Model Cards -->
+    <section class="section" aria-labelledby="cards-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">02 — Профили моделей</p>
+          <h2 class="section__title" id="cards-title">Сильные стороны каждой версии</h2>
+          <p class="section__lead">
+            Все три автомобиля объединяет честная схема с постоянным полным приводом, 5-ступенчатой «механикой» и понижающим рядом.
+          </p>
+        </header>
+
+        <div class="grid-3">
+          <article class="card" id="model-legend">
+            <div class="card__media">
+              <img src="assets/images/niva-legend.jpg" alt="LADA Niva Legend в трёхчетвертном ракурсе на горной дороге" width="1200" height="900">
+            </div>
+            <span class="card__num">МОДЕЛЬ 01 · 3 ДВЕРИ</span>
+            <h3 class="card__title">LADA Niva Legend</h3>
+            <p class="card__text">
+              Эталонная геометрия, минимальная снаряжённая масса 1285 кг и короткая база 2200 мм. Выпускается с мотором 1.7 л (83 л.с., 129 Н·м) и модификациями с 1.8 л (90 л.с., 153 Н·м). Версии Urban и [BLACK] добавляют пластиковые бамперы и городской комфорт.
+            </p>
+            <div class="card__meta">
+              <span class="tag">Клиренс 200 мм</span>
+              <span class="tag">Багажник 265 / 585 л</span>
+              <span class="tag">Бак 42 л</span>
+            </div>
+          </article>
+
+          <article class="card" id="model-bronto">
+            <div class="card__media">
+              <img src="assets/images/niva-bronto.jpg" alt="LADA Niva Bronto с высоким клиренсом и внедорожными колёсами на каменистой тропе" width="1200" height="900">
+            </div>
+            <span class="card__num">МОДЕЛЬ 02 · 3 ДВЕРИ · ВИС-АВТО</span>
+            <h3 class="card__title">LADA Niva Bronto</h3>
+            <p class="card__text">
+              Спецверсия для тяжёлого бездорожья на базе Niva Legend. Дорожный просвет увеличен до 240 мм, установлены усиленный задний мост, доработанные пружины и амортизаторы, главная пара 4,1 (вместо 3,9), шины 235/75 R15 и винтовые самоблоки спереди и сзади.
+            </p>
+            <div class="card__meta">
+              <span class="tag">Клиренс 240 мм</span>
+              <span class="tag">Главная пара 4,1</span>
+              <span class="tag">2 самоблока</span>
+            </div>
+          </article>
+
+          <article class="card" id="model-travel">
+            <div class="card__media">
+              <img src="assets/images/niva-travel.jpg" alt="LADA Niva Travel на грунтовой дороге вдоль горного озера" width="1200" height="900">
+            </div>
+            <span class="card__num">МОДЕЛЬ 03 · 5 ДВЕРЕЙ</span>
+            <h3 class="card__title">LADA Niva Travel</h3>
+            <p class="card__text">
+              Просторный пятидверный внедорожник с колёсной базой 2450 мм, двигателем 1.8 л (90 л.с., 153 Н·м), клиренсом 220 мм и увеличенным багажником 320 / 650 л. Удобнее на трассе и для семьи, сохраняя постоянный 4WD и понижающую передачу.
+            </p>
+            <div class="card__meta">
+              <span class="tag">Клиренс 220 мм</span>
+              <span class="tag">1.8 л · 90 л.с.</span>
+              <span class="tag">Багажник 320 / 650 л</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section section--muted" aria-labelledby="table-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">03 — Точные характеристики</p>
+          <h2 class="section__title" id="table-title">Сравнение технических параметров</h2>
+          <p class="section__lead">
+            Используйте фильтр, чтобы скрыть общие параметры и увидеть только отличия между версиями.
+          </p>
+        </header>
+
+        <div style="margin-bottom:16px;">
+          <button class="btn btn--secondary" type="button" id="toggle-diff-only" aria-pressed="false">
+            Показать только отличия
+          </button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">Параметр</th>
+                <th scope="col">Niva Legend (3 дв.)</th>
+                <th scope="col">Niva Bronto (3 дв.)</th>
+                <th scope="col">Niva Travel (5 дв.)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-same-row>
+                <th scope="row">Тип привода</th>
+                <td>Постоянный 4WD, блокировка центра, понижайка</td>
+                <td>Постоянный 4WD, блокировка центра, понижайка</td>
+                <td>Постоянный 4WD, блокировка центра, понижайка</td>
+              </tr>
+              <tr data-same-row>
+                <th scope="row">Коробка передач</th>
+                <td class="mono">5МТ</td>
+                <td class="mono">5МТ</td>
+                <td class="mono">5МТ</td>
+              </tr>
+              <tr>
+                <th scope="row">Дорожный просвет</th>
+                <td class="mono">200 мм</td>
+                <td class="mono">240 мм</td>
+                <td class="mono">220 мм</td>
+              </tr>
+              <tr>
+                <th scope="row">Двигатель и отдача</th>
+                <td>1.7 л (83 л.с., 129 Н·м) / 1.8 л (90 л.с., 153 Н·м)</td>
+                <td>1.7 л (83 л.с., 129 Н·м) / 1.8 л (90 л.с., «Техно»)</td>
+                <td>1.8 л (90 л.с., 153 Н·м)</td>
+              </tr>
+              <tr>
+                <th scope="row">Блокировки осей и ГП</th>
+                <td>Межосевая блокировка, ГП 3,9</td>
+                <td>Винтовые самоблоки спереди и сзади, ГП 4,1</td>
+                <td>Межосевая блокировка</td>
+              </tr>
+              <tr>
+                <th scope="row">Габариты (Д×Ш×В)</th>
+                <td class="mono">3640–3740 × 1680 × 1640 мм</td>
+                <td>На базе 3-дв. Legend (расширители и шины 235/75 R15)</td>
+                <td class="mono">4099–4113 × 1804 × 1652 (1690) мм</td>
+              </tr>
+              <tr>
+                <th scope="row">Колёсная база</th>
+                <td class="mono">2200 мм</td>
+                <td class="mono">2200 мм</td>
+                <td class="mono">2450 мм</td>
+              </tr>
+              <tr>
+                <th scope="row">Объём багажника</th>
+                <td class="mono">265 / 585 л</td>
+                <td class="mono">265 / 585 л</td>
+                <td class="mono">320 / 650 л</td>
+              </tr>
+              <tr>
+                <th scope="row">Снаряжённая масса</th>
+                <td class="mono">1285 кг (макс. 1610 кг)</td>
+                <td>Увеличена за счёт усиленных узлов и шин</td>
+                <td class="mono">1465–1515 кг (макс. 1860 кг)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h2 class="footer__title">LADA Niva — Презентация возможностей</h2>
+          <p class="footer__text">Информационный проект о конструктивных преимуществах, версиях и истории LADA Niva.</p>
+          <p class="footer__text" style="margin-bottom:0;">Актуальные комплектации и прайс-листы: <a class="footer__link" href="https://www.lada.ru/" target="_blank" rel="noopener noreferrer">lada.ru</a>.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Разделы сайта</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Главная</a></li>
+            <li><a class="footer__link" href="capability.html">Проходимость и конструкция</a></li>
+            <li><a class="footer__link" href="models.html">Модели и версии</a></li>
+            <li><a class="footer__link" href="ownership.html">Выгода и владение</a></li>
+            <li><a class="footer__link" href="stories.html">В деле: сценарии и история</a></li>
+            <li><a class="footer__link" href="testdrive.html">Тест-драйв и чек-лист</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Ключевые цифры</h2>
+          <ul class="footer__list mono" style="font-size:0.86rem;">
+            <li>В серии: с 5 апреля 1977</li>
+            <li>Привод: постоянный 4×4</li>
+            <li>Клиренс: 200 / 220 / 240 мм</li>
+            <li>Масса Legend: 1285 кг</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>Демонстрационный веб-проект · Только проверенные технические факты</span>
+        <span class="mono">WCAG 2.1 AA+ · Editorial Utility Grid</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

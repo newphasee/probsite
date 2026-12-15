@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Выгода и владение — LADA Niva</title>
+  <meta name="description" content="Рациональные плюсы владения LADA Niva: простая конструкция без дорогостоящей электроники, калькулятор годовых расходов на топливо и честный разбор мифов.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="LADA Niva — на главную">
+        <span class="brand__mark" aria-hidden="true">4×4</span>
+        <span>LADA NIVA</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        Меню
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Основная навигация" data-site-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="capability.html">Проходимость</a></li>
+          <li><a class="site-nav__link" href="models.html">Модели</a></li>
+          <li><a class="site-nav__link" href="ownership.html" aria-current="page">Выгода</a></li>
+          <li><a class="site-nav__link" href="stories.html">В деле</a></li>
+          <li class="site-nav__item--mobile-only"><a class="site-nav__link" href="testdrive.html">Тест-драйв</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header-cta" href="testdrive.html">Тест-драйв</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero__eyebrow">Рациональный расчёт</p>
+        <h1 class="page-hero__title">Почему LADA Niva выгодна не только при покупке, но и на дистанции</h1>
+        <p class="page-hero__lead">
+          Отсутствие сложных электронных муфт, умеренная мощность двигателя 83–90 л.с. и распространённость деталей делают эксплуатацию предсказуемой в любом регионе.
+        </p>
+      </div>
+    </section>
+
+    <!-- Ownership Pillars -->
+    <section class="section" aria-labelledby="pillars-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">01 — Конструктивная экономика</p>
+          <h2 class="section__title" id="pillars-title">Четыре причины спокойного владения</h2>
+          <p class="section__lead">
+            Актуальную стоимость автомобиля и сервисных работ уточняйте у официальных дилеров на lada.ru.
+          </p>
+        </header>
+
+        <div class="grid-4">
+          <article class="card">
+            <span class="card__num">МОЩНОСТЬ</span>
+            <h3 class="card__title">83 или 90 л.с.</h3>
+            <p class="card__text">Моторы 1.7 л (83 л.с.) и 1.8 л (90 л.с.) попадают в базовую категорию до 100 л.с. при расчёте транспортного налога и ОСАГО.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">МЕХАНИКА</span>
+            <h3 class="card__title">5МТ без робота и вариатора</h3>
+            <p class="card__text">Классическая механическая коробка передач и раздаточная коробка обходятся без дорогостоящего обслуживания преселективов или АКПП.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">ЛОГИСТИКА</span>
+            <h3 class="card__title">Доступность деталей</h3>
+            <p class="card__text">Массовая модель выпускается с 1977 года: запчасти и расходники легко найти не только в мегаполисах, но и в районных центрах.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">РЕСУРС ДЛЯ ЗАДАЧ</span>
+            <h3 class="card__title">Спрос на вторичном рынке</h3>
+            <p class="card__text">Специализированный компактный внедорожник 4×4 сохраняет устойчивый спрос среди охотников, рыбаков и жителей загородных районов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Fuel Calculator -->
+    <section class="section section--muted" aria-labelledby="calc-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">02 — Калькулятор топлива</p>
+          <h2 class="section__title" id="calc-title">Оцените годовой расход на бензин под ваш пробег</h2>
+          <p class="section__lead">
+            По данным производителя, для LADA Niva Legend (1.7 л) рекомендуется бензин не ниже АИ-95, объём топливного бака — 42 л, заявленный смешанный цикл — около 9,9 л / 100 км.
+          </p>
+        </header>
+
+        <div class="panel grid-12" style="align-items:start;">
+          <form id="fuel-calculator" class="form-grid" style="grid-column:1 / span 7;">
+            <div class="field">
+              <label class="field__label" for="calc-km">Годовой пробег (км)</label>
+              <input class="field__input mono" id="calc-km" type="number" min="1000" max="100000" step="500" value="12000">
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="calc-rate">Средний расход (л / 100 км)</label>
+              <input class="field__input mono" id="calc-rate" type="number" min="5" max="25" step="0.1" value="9.9">
+            </div>
+
+            <div class="field field--full">
+              <label class="field__label" for="calc-price">Ваша цена литра АИ-95 (₽)</label>
+              <input class="field__input mono" id="calc-price" type="number" min="1" max="500" step="0.5" value="58">
+            </div>
+          </form>
+
+          <div class="card card--dark" style="grid-column:8 / -1;" aria-live="polite">
+            <span class="card__num">РАСЧЁТ ПО ВАШИМ ВВОДНЫМ</span>
+            <div style="display:grid;gap:14px;margin-top:8px;">
+              <div>
+                <span class="spec-strip__label">Объём топлива в год</span>
+                <p class="card__metric mono" id="calc-out-liters" style="margin:0;">1 188 л</p>
+              </div>
+              <div>
+                <span class="spec-strip__label">Затраты в год</span>
+                <p class="card__metric mono" id="calc-out-year" style="margin:0;">68 904 ₽</p>
+              </div>
+              <div>
+                <span class="spec-strip__label">В среднем в месяц</span>
+                <p class="card__metric mono" id="calc-out-month" style="margin:0;">5 742 ₽</p>
+              </div>
+            </div>
+            <p class="card__text" style="margin-top:14px;font-size:0.86rem;">
+              Реальный расход зависит от режима движения, прогревов зимой, давления в шинах и работы на бездорожье с понижающей передачей.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Myths & Reality Accordion -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">03 — Мифы и реальность</p>
+          <h2 class="section__title" id="faq-title">Честные ответы на главные сомнения</h2>
+          <p class="section__lead">
+            Ниву не нужно идеализировать: её особенности логично вытекают из внедорожного назначения.
+          </p>
+        </header>
+
+        <div class="accordion">
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+              <span>«Она медленная на трассе?»</span>
+              <span class="accordion__icon" aria-hidden="true">−</span>
+            </button>
+            <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              Да, Niva Legend (1.7 л, 83 л.с.) разгоняется до 100 км/ч примерно за 17 секунд при максимальной скорости 142 км/ч — это автомобиль для спокойного темпа и уверенной тяги на низких скоростях, а не для скоростных обгонов. Для более комфортного передвижения по трассе и поездок с семьёй лучше подходит пятидверная Niva Travel с базой 2450 мм и двигателем 1.8 л (90 л.с., 153 Н·м).
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+              <span>«В салоне до сих пор ничего нет для города и зимы?»</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              В современных исполнениях (например, Niva Legend Urban и спецсерии [BLACK]) доступны кондиционер, подогрев передних сидений, электропривод и обогрев зеркал, а также электрические стеклоподъёмники. Подробный перечень опций по каждой комплектации публикуется на lada.ru.
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+              <span>«Зачем постоянный 4×4, если подключаемый экономнее?»</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              На скользкой дороге, обледенелом подъёме или в глубокой снежной каше постоянный полный привод работает с первой доли секунды без задержек подключения второй оси и без риска перегрева электромагнитной муфты при длительной нагрузке.
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+              <span>«Хватит ли места в багажнике?»</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              У трёхдверной Niva Legend объём багажника составляет 265 л, а со сложенными задними сиденьями увеличивается до 585 л. Если регулярно возите снаряжение и пассажиров, у пятидверной Niva Travel багажник больше — 320 л в стандарте и 650 л при сложенном втором ряде.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h2 class="footer__title">LADA Niva — Презентация возможностей</h2>
+          <p class="footer__text">Информационный проект о конструктивных преимуществах, версиях и истории LADA Niva.</p>
+          <p class="footer__text" style="margin-bottom:0;">Актуальные комплектации и прайс-листы: <a class="footer__link" href="https://www.lada.ru/" target="_blank" rel="noopener noreferrer">lada.ru</a>.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Разделы сайта</h2>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="index.html">Главная</a></li>
+            <li><a class="footer__link" href="capability.html">Проходимость и конструкция</a></li>
+            <li><a class="footer__link" href="models.html">Модели и версии</a></li>
+            <li><a class="footer__link" href="ownership.html">Выгода и владение</a></li>
+            <li><a class="footer__link" href="stories.html">В деле: сценарии и история</a></li>
+            <li><a class="footer__link" href="testdrive.html">Тест-драйв и чек-лист</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Ключевые цифры</h2>
+          <ul class="footer__list mono" style="font-size:0.86rem;">
+            <li>В серии: с 5 апреля 1977</li>
+            <li>Привод: постоянный 4×4</li>
+            <li>Клиренс: 200 / 220 / 240 мм</li>
+            <li>Масса Legend: 1285 кг</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>Демонстрационный веб-проект · Только проверенные технические факты</span>
+        <span class="mono">WCAG 2.1 AA+ · Editorial Utility Grid</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
